@@ -1,0 +1,28 @@
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f9f9f9;
+  }
+  
+  .navbar-brand {
+    font-weight: bold;
+    font-size: 1.4rem;
+  }
+  
+  .donation-section {
+    background-color: #fff;
+  }
+  
+  .card {
+    border: 1px solid #ddd;
+    border-radius: 15px;
+  }
+  
+  .card h5 {
+    color: #007bff;
+  }
+  
+  .alert {
+    border-radius: 10px;
+    font-size: 1rem;
+  }
+  

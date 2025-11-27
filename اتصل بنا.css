@@ -1,0 +1,46 @@
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f8f9fa;
+  }
+  
+  .navbar-brand {
+    font-weight: bold;
+    font-size: 1.3rem;
+  }
+  
+  .contact-section {
+    background-color: #ffffff;
+    padding: 40px 20px;
+  }
+  
+  .contact-info h3 {
+    font-weight: bold;
+    color: #343a40;
+    margin-top: 20px;
+  }
+  
+  .contact-info p {
+    color: #555;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+  }
+  
+  .map-responsive {
+    overflow: hidden;
+    padding-bottom: 56.25%;
+    position: relative;
+    height: 0;
+  }
+  
+  .map-responsive iframe {
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+  }
+  
+  footer {
+    font-size: 0.9rem;
+  }
+  

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الأحداث و الفعاليات </title>
+  <link rel="icon" href="ilyas.png" type="image/png" sizes="64x64">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+    
+    :root {
+      --main-color: #005f73;
+      --secondary-color: #0a9396;
+      --highlight-color: #ee9b00;
+      --light-bg: #fdfcfb;
+      --dark-color: #222222;
+    }
+    
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background-color: var(--light-bg);
+      color: var(--dark-color);
+    }
+    
+    /* Navbar */
+    .navbar {
+      background-color: var(--main-color) !important;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.4rem;
+      color: #fff !important;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .navbar-brand img {
+      border-radius: 50%;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+    }
+    .navbar-nav .nav-link {
+      color: #ffffff !important;
+      font-weight: 500;
+    }
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: var(--highlight-color) !important;
+    }
+    .dropdown-menu {
+      background-color: #fff;
+      border: 1px solid #ccc;
+    }
+    .dropdown-item {
+      color: var(--dark-color);
+    }
+    .dropdown-item:hover {
+      background-color: #f3f3f3;
+      color: var(--main-color);
+    }
+    
+    /* Event Sections */
+    .event-section,
+    .program-section {
+      background-color: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+    
+    .event-section p,
+    .program-section p {
+      font-size: 1.1rem;
+      color: var(--dark-color);
+      line-height: 1.8;
+    }
+    
+    .event-img {
+      width: 30%;
+      height: auto;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      margin: 0.75rem;
+      transition: transform 0.3s ease;
+    }
+    .event-img:hover {
+      transform: scale(1.03);
+    }
+    
+    .program-section h3.section-title {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--main-color);
+      border-bottom: 2px solid var(--highlight-color);
+      padding-bottom: 0.5rem;
+    }
+    
+    .program-section img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    
+    /* Footer */
+    footer {
+      background-color: var(--main-color);
+      color: #fff;
+    }
+    </style>
+    
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="ilyas.png" alt="لوغو الجمعية" class="logo-img me-2" />
+        جمعية بصمة أمل للتنمية و الأعمال الإجتماعية
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">تعرف علينا</a>
+            <ul class="dropdown-menu text-end">
+              <li><a class="dropdown-item" href="عن الجمعية.html">عن الجمعية</a></li>
+              <li><a class="dropdown-item" href="الهيكل التنظيمي و أعظاء مجلس الإدارة.html">الهيكل التنظيمي و أعضاء المجلس</a></li>
+              <li><a class="dropdown-item" href="البرنامج السنوي.html">البرنامج السنوي</a></li>
+              <li><a class="dropdown-item active" href="#">الأحداث و الفعاليات</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">المركز الإعلامي</a>
+            <ul class="dropdown-menu text-end">
+               <li><a class="dropdown-item" href="الأخبار.html">الأخبار</a></li>
+              <li><a class="dropdown-item" href="الصور.html">الصور</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="تبرع الآن.html">تبرع الآن</a></li>
+          <li class="nav-item"><a class="nav-link" href="تطوع الآن.html">تطوع الآن</a></li>
+          <li class="nav-item"><a class="nav-link" href="اتصل بنا.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Events Content -->
+  <div class="container py-5">
+    <div class="event-section" style="background-color: #f1f8f6;">
+      <div class="d-flex flex-wrap justify-content-center">
+        <img src="A.jpg" class="event-img" alt="صورة 1">
+        <img src="B.jpg" class="event-img" alt="صورة 2">
+        <img src="C.jpg" class="event-img" alt="صورة 3">
+      </div>
+      <p>
+ألم الدراسة لحظة وتنتهي لكن إهمالها  ألم يستمر مدى الحياة.
+جانب من اللقاء التواصلي الذي انعقد حول  "الانقطاع الجامعي" و الذي تميز بنقاش مستفيض تم من خلاله الوقوف عند مجموعة من الإكراهات التي تشكل العامل الأول لمغادرة الجامعة؛ وتم اقتراح مجموعة من الحلول، تم صياغتها على شكل مطالب ترفع إلى القائمين على الشأن المحلي
+
+شكرا للحضور الكريم
+
+النجاح=الموهبة والدراسة والاجتهاد
+
+      </p>
+
+      <div class="d-flex flex-wrap justify-content-center">
+        <img src="E.jpg" class="event-img" alt="صورة 1">
+        <img src="F.jpg" class="event-img" alt="صورة 2">
+        <img src="G.jpg" class="event-img" alt="صورة 3">
+      </div>
+      <p>
+        جمعيتنا تضع بصمة استقبال -- ومع أطفالنا نرسم لوحة من الآمال
+      </p>
+
+      <div class="d-flex flex-wrap justify-content-center">
+        <img src="H.jpg" class="event-img" alt="صورة 1">
+        <img src="I.jpg" class="event-img" alt="صورة 2">
+        <img src="J.jpg" class="event-img" alt="صورة 3">
+      </div>
+      <p>
+    بتعاون مع مؤسسة م-م إدلسان نظمت الجمعية اليوم 29-04-2023
+صبحية تربوية ترفيهية لفائدة تلاميذ فرعية المكسم أفرى , مع الشكر<br>
+.لمدير المؤسسة وكل أساتذة الفرعية
+
+
+      </p>
+
+      <div class="d-flex flex-wrap justify-content-center">
+        <img src="K.jpg" class="event-img" alt="صورة 1">
+        <img src="L.jpg" class="event-img" alt="صورة 2">
+        <img src="M.jpg" class="event-img" alt="صورة 3">
+      </div>
+      <p>
+        بين السهول والجبال نسعى لرسم البسمة<br>
+         على وجوه الأطفال
+      </p>
+      <div class="program-section" style="background-color: #f1f8f6;">
+        <h3 class="section-title">فعاليات متنوعة</h3>
+        <div class="d-flex flex-wrap justify-content-between text-center">
+          <div class="col-md-4 mb-4">
+            <img src="EE.jpg" alt="فعالية 1" class="img-fluid mb-2">
+<P>صور من الورشة التفاعلية الرابعة في مجال "المعامل اليدوية" من الملتقى التكويني "شاركنا ابداعك" في دورته الأولى من تأطير : شيماء حمداوي.. فيروز قبوش.. نجاة كوبي. </P>          </div>
+          <div class="col-md-4 mb-4">
+            <img src="XX.jpg" alt="فعالية 2" class="img-fluid mb-2">
+<P>نقفل برنامجنا التكويني بورشة في الحماية القانونية للطفولة تحت عنوان "مسؤولية المؤطر ازاء سلامة الطفل" من تأطير الآنسة : صفاء البخاري</P>          </div>
+        </div>
+      </div>
+     <div class="program-section" style="background-color: #f1f8f6;">
+        <h3 class="section-title">فعاليات متنوعة</h3>
+        <div class="d-flex flex-wrap justify-content-center gap-4 text-center">
+          <div class="col-md-3 px-2 mb-4">
+            <img src="2.jpg" alt="فعالية 1" class="img-fluid mb-2">
+            <p>ورشة إعداد الممثل من تأطير السيد "أيوب شوقي"</p>
+          </div>
+          <div class="col-md-3 px-2 mb-4">
+            <img src="3.jpg" alt="فعالية 2" class="img-fluid mb-2">
+            <p>الوقاية الصحية من تأطير السيدة : فاطمة الزهراء ويكرزن</p>
+          </div>
+          <div class="col-md-3 px-2 mb-4">
+            <img src="11.jpg" alt="فعالية 3" class="img-fluid mb-2">
+            <p>ورشة "تقنيات تسيير الأنشودة التربوية" من تأطير السيدة صفاء البخاري والسيد نعمان بولارجام</p>
+          </div>
+        </div>
+     </div>
+  <div class="d-flex flex-wrap justify-content-center">
+        <img src="111.jpg" class="event-img" alt="صورة 1">
+        <img src="22.jpg" class="event-img" alt="صورة 2">
+        <img src="33.jpg" class="event-img" alt="صورة 3">
+      </div>
+<P>تزامنا مع الدخول المدرسي وبتنسيق مع مركز ابتسامة للأطفال الصبغيين(21)والذهنيين بورزازت ارتأت  جمعية بصمة أمل  للتنمية والأعمال الإجتماعية بإدلسان يومه 12/09/22 القيام بصبحية لإستقبال أطفال المركز استعدادا للموسم الجديد 2022/2023 ،تخللت هذه الصبحية فقرات ترفيهية من "إنشاد ورقص واستمتاع بالبهلوان" الذي رافق الأطفال طيلة الفقرات. والحمد لله قد لقي النشاط  إعجاب الأطفال الذين تفاعلوا معه بالإيجاب ومن تمت فقد مرت الصبحية في ظروف ممتعة جدا كلها إبتسامة وسرور، شكرا لمركز إبتسامة وجميع أطره الإدارية والتربوية  على إعطاء جمعية بصمة أمل فرصة  لترسم  إبتسامة وتضع بصمة 
+
+</P>
+<div class="d-flex flex-wrap justify-content-center">
+        <img src="AA.jpg" class="event-img" alt="صورة 1">
+        <img src="BB.jpg" class="event-img" alt="صورة 2">
+        <img src="55.jpg" class="event-img" alt="صورة 3">
+      </div>
+<P>بتنسيق مع إدارة مجموعة مدارس إدلسان و جمعية الاباء نظمت جمعية بصمة أمل للتنمية والاعمال الاجتماعية  بادلسان صبحية لاستقبال أطفال المؤسسة في أولى ايام الدراسة للموسم الدراسي 2022/2023 الذي جاء تحت شعار "من أجل مدرسة ذات جودة للجميع"
+
+</P>
+<div class="d-flex flex-wrap justify-content-center">
+        <img src="T.jpg" class="event-img" alt="صورة 1">
+        <img src="R.jpg" class="event-img" alt="صورة 2">
+        <img src="Y.jpg" class="event-img" alt="صورة 3">
+      </div>
+<P>نظمت جمعية بصمة أمل للتنمية والأعمال الاجتماعيه بادلسان يوم السبت 27 غشت 2022 على الساعة 18:00 لقاء تواصليا مع شباب المنطقة، اذ جاء تحت شعار المقاربة التواصلية والعمل التشاركي منفذ لتجويد العمل.
+
+كان اللقاء فرصة للتعريف بالجمعية، بالإضافة إلى أنه محطة لمناقشة تحديات العمل الجمعوي بالمنطقة، وأي فعل جمعوي نريد؛ هذا الى جانب وضع مقترحات أنشطة و نماذج مشاريع يمكن للجمعية الاشتغال عليها و إدراجها في برنامجها العام السنوي الذي تسعى من خلاله أن تستهدف مختلف الفئات الاجتماعية في مختلف المجالات
+
+فشكرا للحضور الكريم، ولكل من أسهم في انجاح هذا اللقاء
+
+</P>
+<div class="d-flex flex-wrap justify-content-center">
+        <img src="W.jpg" class="event-img" alt="صورة 1">
+        <img src="X.jpg" class="event-img" alt="صورة 2">
+        <img src="V.jpg" class="event-img" alt="صورة 3">
+      </div>
+<P>تنزيلا للبرنامج السنوي نظمت #جمعية_بصمة_أمل_للتنمية_والأعمال_الإجتماعيه_بإدلسان ورشة  تكوينية تفاعلية بعنوان " التدبير القانوني والمالي للجمعيات" من تأطير السيد: عبد_الحليم_بولارجام  خريج المعهد الملكي لتكوين الأطر ، موظف بوزارة الشباب والثقافة والتواصل قطاع الشباب ، عضو بالمجلس الإداري للنسيج الجمعوي للتنمية بإقليم ورزازات، رئيس هيئة المساواة وتكافؤ الفرص ومقاربة النوع  بالجماعة الترابية إدلسان، ومنسق لجنة الشباب بالهيئة بالمجلس الإقليمي؛ تميزت الورشة بالتفاعل الجاد والنقاش العلمي من قبل الحضور  الذين أبانوا على اهتمامه بالعمل الجمعوي، وإيمانهم  بأن الجمعيات عنصر  أساسي لتحقيق التنمية الشاملة والرفاه الإجتماعي، وهو المدخل لنشر روح التطوع وتحمل مسؤولية النهوض بأوضاع هذا الوطن
+
+</P>
+<div class="d-flex flex-wrap justify-content-center">
+        <img src="6.jpg" class="event-img" alt="صورة 1">
+        <img src="7.jpg" class="event-img" alt="صورة 2">
+        <img src="8.jpg" class="event-img" alt="صورة 3">
+      </div>
+<P>نظمت جمعية بصمة أمل للتنمية و الأعمال الإجتماعية يومه الخميس 21 يوليوز 2022، انطلاقا من الساعة 18:00 مساء ورشة في مجال الصحة   من تقديم. خريجة المعهد العالي للمهن التمريضية وتقنيات الصحة ممرضة متعددة التخصصات صفاء  ويكرزن، وقد كان موضوع الورشة هو   "سرطان الثدي"، قدمت من خلاله الممرضة تعريفا وجيزا لسرطان الثدي والفئات المعرضة للإصابة به  وكذلك العوامل التي تزيد من خطر الإصابة به، إضافة إلى طرق الكشف المبكر عنه مركزة على طرق الكشف الذاتي بشكل دقيق ومفصل ، هذا دون أن ننسى طرق العلاج في حالة الاصابة لقدر الله ، وقد كان هذا تحت تركيز كبير من السيدات الحاضرات  خاصة بعد فتح باب النقاش والتساؤلات
+
+</P>
+<div class="d-flex flex-wrap justify-content-center">
+        <img src="0.jpg" class="event-img" alt="صورة 1">
+        <img src="88.jpg" class="event-img" alt="صورة 2">
+        <img src="9.jpg" class="event-img" alt="صورة 3">
+      </div>
+<P>نظمت جمعية بصمة أمل للتنمية و الأعمال الإجتماعية يومه 15/07/22 بقاعة اجتماعات الجماعة الترابية ادلسان  ثاني نشاط لها ، والذي كان عبارة عن ورشة في  *التوجيه الجامعي والمهني وبناء المشروع الشخصي للمتعلم* بتأطير من الأستاذ والموجه ابن المنطقة الحسين ايت حمو، ابتداء من الساعة 17:00 مساء ، وقد  جاء ذلك برغبة منا في إطلاع التلاميذ على آفاق ما بعد الباكالوريا خاصة وأن جماعة ادلسان تضم تلاميذ نبهاء حاصلين على معدلات مميزة جدا تستحق التشجيع والمواكبة ، وقد حضر الدورة مجموعة مهمة من التلاميذ و أشخاص من المجتمع المدني وكذلك من المجلس الجماعي ادلسان ، ناهيك عن طلبة وخريجين من مختلف الشعب الذين حضروا من أجل تشارك تجاربهم في الدراسات العليا وبالفعل كانت تدخلاتهم جد محفزة ومضبوطة ومعززة لما قدمه الأستاذ الحسين، هكذا وقد كان للجمعية الشرف بأن كانت أولى أنشطتها ناجحة وذات صدى طيب. 
+
+</P>
+<div class="d-flex flex-wrap justify-content-center">
+        <img src="S.jpg" class="event-img" alt="صورة 1">
+        <img src="U.jpg" class="event-img" alt="صورة 2">
+        <img src="Q.jpg" class="event-img" alt="صورة 3">
+      </div>
+<P>في إطار تقاسم التجارب والانفتاح على طاقات شباب المنطقة: نظمت جمعية بصمة أمل للتنمية والأعمال الاجتماعية يوم 13/07/2022 ابتداء من الساعة 17:00 ورشة تكوينية في موضوع "البرمجة وتطوير مواقع الويب" من تأطير الأستاذة سعيدة أبراغ طالبة بالمدرسة الوطنية للعلوم التطبيقية تخصص " Data science et l'intelligence artificielle" ، وقد شهد النشاط حضورا مهما ونقاشا حاميا في ذات الصدد مما يدل على اهتمام شباب المنطقة بالموضوع وتعطشهم لهكذا أنشطة. 
+
+</P>
+      </div>
+
+ 
+
+  <!-- Footer -->
+<footer class="text-white text-center py-3 mt-5" style="background-color: #005f73;">
+  <div class="container">
+    &copy; 2025 جمعية بصمة أمل. جميع الحقوق محفوظة.
+  </div>
+</footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

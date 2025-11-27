@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تبرع الآن </title>
+  <link rel="icon" href="ilyas.png" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+    :root {
+      --main-color: #005f73;
+      --secondary-color: #0a9396;
+      --highlight-color: #ee9b00;
+      --light-bg: #fdfcfb;
+      --dark-color: #222222;
+    }
+
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background-color: var(--light-bg);
+      color: var(--dark-color);
+    }
+
+    /* Navbar */
+    .navbar-light {
+      background-color: var(--main-color) !important;
+    }
+
+    .navbar-light .navbar-brand,
+    .navbar-light .navbar-nav .nav-link {
+      color: #ffffff;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-light .navbar-nav .nav-link:hover,
+    .navbar-light .navbar-nav .nav-link.active {
+      color: var(--highlight-color);
+    }
+
+    .navbar-light .dropdown-menu {
+      background-color: #ffffff;
+      border: 1px solid #ccc;
+    }
+
+    .navbar-light .dropdown-item {
+      color: var(--dark-color);
+    }
+
+    .navbar-light .dropdown-item:hover {
+      background-color: #f3f3f3;
+      color: var(--main-color);
+    }
+
+    .logo-img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #fff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .logo-img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Donation Section */
+    .donation-section h2 {
+      font-weight: 700;
+      color: var(--main-color);
+    }
+
+    .donation-section p.lead {
+      color: var(--dark-color);
+      font-size: 1.25rem;
+    }
+
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: box-shadow 0.3s ease;
+      background-color: #fff;
+    }
+
+    .card:hover {
+      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    }
+
+    .card h5 {
+      color: var(--secondary-color);
+      font-weight: 700;
+    }
+
+    .alert {
+      border-radius: 10px;
+      font-size: 1rem;
+      background-color: #e0f7fa;
+      color: #006064;
+      border-color: #b2ebf2;
+    }
+
+    footer {
+      background-color: var(--main-color);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="ilyas.png" alt="لوغو الجمعية" class="logo-img me-2" />
+        جمعية بصمة أمل للتنمية و الأعمال الإجتماعية
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown">تعرف علينا</a>
+            <ul class="dropdown-menu text-end">
+              <li><a class="dropdown-item" href="عن الجمعية.html">عن الجمعية</a></li>
+              <li><a class="dropdown-item" href="الهيكل التنظيمي و أعظاء مجلس الإدارة.html">الهيكل التنظيمي و أعضاء المجلس</a></li>
+              <li><a class="dropdown-item" href="البرنامج السنوي.html">البرنامج السنوي</a></li>
+              <li><a class="dropdown-item" href="الأحداث و الفعاليات.html">الأحداث و الفعاليات</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="mediaDropdown" role="button" data-bs-toggle="dropdown">المركز الإعلامي</a>
+            <ul class="dropdown-menu text-end">
+              <li><a class="dropdown-item" href="الأخبار.html">الأخبار</a></li>
+              <li><a class="dropdown-item" href="الصور.html">الصور</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="#">تبرع الآن</a></li>
+          <li class="nav-item"><a class="nav-link" href="تطوع الآن.html">تطوع الآن</a></li>
+          <li class="nav-item"><a class="nav-link" href="اتصل بنا.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Donation Section -->
+  <section class="donation-section py-5" >
+    <div class="container text-center" >
+      <h2 class="mb-4" >تبرع الآن</h2>
+      <p class="lead mb-4">ساهم معنا في دعم مشاريع التنمية والعمل الاجتماعي</p>
+      <div class="card p-4 mx-auto shadow-lg" style="background-color: #f1f8f6;" style="max-width: 500px;" >
+        <h5 class="mb-3">اسم البنك:</h5>
+        <p class="fs-5">AL BARID BANK</p>
+        <h5 class="mb-3">رقم الحساب:</h5>
+        <p class="fs-5 text-dark">350 810 0000000011001796 05</p>
+        <h5 class="mb-3">اسم الحساب:</h5>
+        <p class="fs-5">ASSOCIATION BASMATE AMAL</p>
+
+        <div class="alert mt-4" role="alert">
+          شكراً لمساهمتكم الكريمة في دعم الجمعية وأهدافها!
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-white text-center py-3 mt-5">
+    <div class="container">
+      &copy; 2025 جمعية بصمة أمل. جميع الحقوق محفوظة.
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

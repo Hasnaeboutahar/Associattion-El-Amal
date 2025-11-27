@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اتصل بنا</title>
+  <link rel="icon" href="ilyas.png" type="image/png" sizes="64x64">
+
+  <!-- Bootstrap CSS RTL -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet" />
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+    :root {
+      --main-color: #005f73;
+      --secondary-color: #0a9396;
+      --highlight-color: #ee9b00;
+      --light-bg: #fdfcfb;
+      --dark-color: #222222;
+      --light-text: #555555;
+    }
+
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background-color: var(--light-bg);
+      color: var(--dark-color);
+      margin: 0;
+      padding: 0;
+    }
+
+    nav.navbar {
+      background-color: var(--main-color) !important;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    nav.navbar .navbar-brand,
+    nav.navbar .navbar-nav .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav.navbar .navbar-nav .nav-link:hover,
+    nav.navbar .navbar-nav .nav-link.active {
+      color: var(--highlight-color) !important;
+    }
+
+    nav.navbar .dropdown-menu {
+      background-color: #fff;
+      border: 1px solid #ccc;
+      min-width: 10rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    nav.navbar .dropdown-item {
+      color: var(--dark-color);
+      transition: background-color 0.3s ease, color 0.3s ease;
+      font-weight: 500;
+    }
+
+    nav.navbar .dropdown-item:hover {
+      background-color: var(--light-bg);
+      color: var(--main-color);
+    }
+
+    .logo-img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #fff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .logo-img:hover {
+      transform: scale(1.05);
+    }
+
+    .contact-section {
+      padding: 60px 20px;
+      background-color: #ffffff;
+      box-shadow: 0 0 20px rgba(0,0,0,0.05);
+      border-radius: 12px;
+      max-width: 900px;
+      margin: 40px auto;
+      color: var(--dark-color);
+    }
+
+    .contact-section h2 {
+      font-weight: 700;
+      margin-bottom: 30px;
+      color: var(--main-color);
+    }
+
+    .contact-info h3 {
+      font-weight: 600;
+      margin-top: 20px;
+      color: var(--secondary-color);
+    }
+
+    .contact-info p,
+    .contact-info a {
+      font-size: 1.1rem;
+      color: var(--light-text);
+    }
+
+    .contact-info a {
+      text-decoration: none;
+      transition: color 0.3s ease;
+      font-weight: 600;
+    }
+
+    .contact-info a:hover {
+      color: var(--highlight-color);
+      text-decoration: underline;
+    }
+
+    .contact-info i {
+      margin-left: 5px;
+      color: var(--main-color);
+    }
+
+    .map-responsive {
+      overflow: hidden;
+      padding-bottom: 56.25%;
+      position: relative;
+      height: 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-top: 10px;
+    }
+
+    .map-responsive iframe {
+      left: 0;
+      top: 0;
+      height: 100%;
+      width: 100%;
+      position: absolute;
+      border: 0;
+      border-radius: 12px;
+    }
+
+    footer {
+      background-color: var(--main-color);
+      color: #fff;
+      font-size: 0.9rem;
+      padding: 20px 0;
+      margin-top: 50px;
+      text-align: center;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.3);
+    }
+
+    @media (max-width: 767px) {
+      .contact-section {
+        padding: 30px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="ilyas.png" alt="لوغو الجمعية" class="logo-img me-2" />
+        جمعية بصمة أمل للتنمية و الأعمال الإجتماعية
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="تبديل التنقل">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">تعرف علينا</a>
+            <ul class="dropdown-menu text-end" aria-labelledby="aboutDropdown">
+              <li><a class="dropdown-item" href="عن الجمعية.html">عن الجمعية</a></li>
+              <li><a class="dropdown-item" href="الهيكل التنظيمي و أعظاء مجلس الإدارة.html">الهيكل التنظيمي و أعضاء المجلس</a></li>
+              <li><a class="dropdown-item" href="البرنامج السنوي.html">البرنامج السنوي</a></li>
+              <li><a class="dropdown-item" href="الأحداث و الفعاليات.html">الأحداث و الفعاليات</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="mediaDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">المركز الإعلامي</a>
+            <ul class="dropdown-menu text-end" aria-labelledby="mediaDropdown">
+              <li><a class="dropdown-item" href="الأخبار.html">الأخبار</a></li>
+              <li><a class="dropdown-item" href="الصور.html">الصور</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="تبرع الآن.html">تبرع الآن</a></li>
+          <li class="nav-item"><a class="nav-link" href="تطوع الآن.html">تطوع الآن</a></li>
+          <li class="nav-item"><a class="nav-link active" href="اتصل بنا.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section class="contact-section" style="background-color: #f1f8f6;">
+    <div class="container">
+      <h2 class="text-center">اتصل بنا</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="contact-info">
+            <h3>العنوان :</h3>
+            <p>جماعة ادلسان - ورزازات - المملكة المغربية</p>
+
+            <h3>الهاتف :</h3>
+            <p>(+212) 06 93 52 29 21</p>
+
+            <h3>البريد الإلكتروني :</h3>
+            <p><i class="bi bi-envelope-fill"></i> association.espoir.empreinte@gmail.com</p>
+
+            <h3>روابط التواصل :</h3>
+            <p>
+              <a href="https://www.instagram.com/association.espoir.empreinte/?igshid=MzRlODBiNWFlZA%3D%3D" target="_blank">
+                <i class="bi bi-instagram"></i> إنستغرام
+              </a> |
+              <a href="https://web.facebook.com/profile.php?id=100083233253050" target="_blank">
+                <i class="bi bi-facebook"></i> فيسبوك
+              </a> |
+              <a href="https://wa.me/212693522921" target="_blank">
+                <i class="bi bi-whatsapp"></i> واتساب
+              </a> |
+              <a href="mailto:association.espoir.empreinte@gmail.com">
+                <i class="bi bi-envelope-fill"></i> إيميل
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="map-responsive">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13680.183645612582!2d-6.651478!3d30.997097000000004!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdbb6eb2bbc6195f%3A0xcf90e032082a5dcc!2sIdelsane%2C%20Morocco!5e0!3m2!1sen!2sus!4v1747856553803!5m2!1sen!2sus"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container text-center">
+      &copy; 2025 جمعية بصمة أمل. جميع الحقوق محفوظة.
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

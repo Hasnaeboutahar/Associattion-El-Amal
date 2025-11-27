@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>البرنامج السنوي </title>
+  <link rel="icon" href="ilyas.png" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+    :root {
+      --main-color: #005f73;        /* أزرق ملكي */
+      --secondary-color: #0a9396;   /* فيروزي */
+      --highlight-color: #ee9b00;   /* برتقالي */
+      --light-bg: #fdfcfb;
+      --dark-color: #222222;
+    }
+
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background-color: var(--light-bg);
+      color: var(--dark-color);
+    }
+
+    .navbar {
+      background-color: var(--main-color) !important;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.4rem;
+      color: #fff !important;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .navbar-brand img {
+      border-radius: 50%;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+    }
+
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: var(--highlight-color) !important;
+    }
+
+    .dropdown-menu {
+      text-align: right;
+      background-color: #fff;
+      border: 1px solid #ddd;
+    }
+
+    .dropdown-item {
+      color: var(--dark-color);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .dropdown-item:hover {
+      background-color: #f3f3f3;
+      color: var(--main-color);
+    }
+
+    .section-title {
+      font-weight: 700;
+      color: var(--main-color);
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background-color: var(--highlight-color);
+      margin-top: 10px;
+    }
+
+    .program-section {
+      background-color: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+      padding: 2rem;
+      margin-bottom: 2.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .program-section:hover {
+      transform: translateY(-5px);
+    }
+
+    .program-content {
+      display: flex;
+      align-items: flex-start;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .program-text {
+      flex: 1 1 55%;
+    }
+
+    .program-text p {
+      font-size: 1.1rem;
+      line-height: 2;
+      color: #444;
+    }
+
+    .program-img {
+      flex: 1 1 40%;
+      max-width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+
+    @media (max-width: 768px) {
+      .program-content {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .program-img {
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+      }
+    }
+
+    footer {
+      margin-top: 4rem;
+      background-color: var(--main-color);
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg shadow-sm">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">
+      <img src="ilyas.png" alt="لوغو الجمعية" />
+      جمعية بصمة أمل للتنمية و الأعمال الإجتماعية
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">تعرف علينا</a>
+          <ul class="dropdown-menu text-end">
+            <li><a class="dropdown-item" href="عن الجمعية.html">عن الجمعية</a></li>
+            <li><a class="dropdown-item" href="الهيكل التنظيمي و أعظاء مجلس الإدارة.html">الهيكل التنظيمي و أعضاء المجلس</a></li>
+            <li><a class="dropdown-item active" href="#">البرنامج السنوي</a></li>
+            <li><a class="dropdown-item" href="الأحداث و الفعاليات.html">الأحداث و الفعاليات</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">المركز الإعلامي</a>
+          <ul class="dropdown-menu text-end">
+            <li><a class="dropdown-item" href="الأخبار.html"> الأخبار </a></li>
+            <li><a class="dropdown-item" href="الصور.html">الصور</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="تبرع الآن.html">تبرع الآن</a></li>
+        <li class="nav-item"><a class="nav-link" href="تطوع الآن.html">تطوع الآن</a></li>
+        <li class="nav-item"><a class="nav-link" href="اتصل بنا.html">اتصل بنا</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Content -->
+<div class="container py-5">
+
+  <!-- المجال التربوي -->
+  <div class="program-section" style="background-color: #f1f8f6;">
+    <h3 class="section-title">المجال التربوي</h3>
+    <div class="program-content">
+      <div class="program-text">
+        <p>
+          تنشيط المؤسسات التعليمية بالمنطقة والمساهمة في أنشطة الحياة المدرسية؛<br>
+          الدعم التربوي؛<br>
+          ملتقيات في التوجيه وبناء المشروع الشخصي للمتعلم (تلميذ/ طالب)؛<br>
+          دورات تكوينية في المهارات الحياتية؛<br>
+          الملتقيات التربوية والمقامات اللغوية والعلمية.
+        </p>
+      </div>
+      <img src="ba.jpg" alt="المجال التربوي" class="program-img">
+    </div>
+  </div>
+
+  <!-- المجال الترفيهي -->
+  <div class="program-section" style="background-color: #f1f8f6;">
+    <h3 class="section-title">المجال الترفيهي</h3>
+    <div class="program-content">
+      <div class="program-text">
+        <p>
+          الاحتفال بالأيام الوطنية والدينية؛<br>
+          الرحلات والخرجات.
+        </p>
+      </div>
+      <img src="ll.jpg" alt="المجال الترفيهي" class="program-img">
+    </div>
+  </div>
+
+  <!-- المجال الاجتماعي -->
+  <div class="program-section" style="background-color: #f1f8f6;">
+    <h3 class="section-title">المجال الاجتماعي</h3>
+    <div class="program-content">
+      <div class="program-text">
+        <p>
+          مبادرة دفء الشتاء؛<br>
+          مبادرة على الخير أعوان: وهي مبادرة تمدرس الطفل اليتيم؛<br>
+          مبادرة لست وحدك: تمويل مصاريف تنقل الطلبة من أجل التحضير واجتياز مباريات ما بعد الباكالوريا؛<br>
+          تنظيم ندوات وموائد في المجال التربوي والثقافي والسوسيو اقتصادي؛<br>
+          احتضان وتنظيم دورات تكوينية في المجال التربوي والثقافي؛<br>
+          تنظيم الحملات والتوعية في مجال المواطنة وحقوق الإنسان.
+        </p>
+      </div>
+      <img src="kk.jpg" alt="المجال الاجتماعي" class="program-img">
+    </div>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    &copy; 2025 جمعية بصمة أمل. جميع الحقوق محفوظة.
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

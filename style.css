@@ -1,0 +1,45 @@
+/* Navbar blanche avec textes sombres et effet hover bleu */
+.navbar-light {
+  background-color: #fff; /* خلفية بيضاء */
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: #333; /* نص داكن */
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+  color: #007bff; /* تأثير hover أزرق */
+}
+
+/* قائمة dropdown */
+.dropdown-menu {
+  background-color: #fff;
+  border: 1px solid #ddd;
+}
+
+.dropdown-item {
+  color: #333;
+}
+
+.dropdown-item:hover {
+  background-color: #f8f9fa;
+  color: #007bff;
+}
+
+/* لوغو دائري أنيق */
+.logo-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%; /* دائري */
+  object-fit: cover;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease-in-out;
+}
+
+.logo-img:hover {
+  transform: scale(1.05);
+}
